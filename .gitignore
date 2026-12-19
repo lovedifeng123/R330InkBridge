@@ -1,0 +1,19 @@
+# 构建产物
+*.exe
+*.pdb
+
+# 运行时数据
+capture.prn
+*.prn
+jobs/
+failed/
+bridge.log
+calibration.ini
+
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
+*.user
+*.suo
